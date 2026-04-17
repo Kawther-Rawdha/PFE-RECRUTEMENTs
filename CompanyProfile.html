@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<head>
+<title>  Profile  </title>
+</head>
+ <div>
+                <h3>Company information</h3>
+                {{form.company_name.label}}
+                {{form.company_name()}}
+                {{form.email.label}}
+                {{form.email()}}
+                <br>
+                {{form.phone_number.label}}
+                {{form.phone_number()}}
+                {{form.adress.label}}
+                {{form.adress()}}
+            </div>
+            <div>
+              <h3>Social media information </h3>
+                {{form.facebook.label}}
+                {{form.facebook()}}
+                {{form.website.label}}
+                {{form.website()}}
+                {{form.linkedin.label}}
+                {{form.linkedin()}}
+
+   </div>
+       <a href="{{url_for('logout')}}"><button>Log Out</button></a>
+</html>
+

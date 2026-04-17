@@ -1,0 +1,804 @@
+antecedents,consequents,support,confidence,lift
+Projects_bin=high,Employability=Yes,0.655,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high",Employability=Yes,0.655,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.655,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.655,1.0,1.0256410256410258
+High_School_GPA_bin=excellent,Employability=Yes,0.65,1.0,1.0256410256410258
+"Networking_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.65,1.0,1.0256410256410258
+"SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.65,1.0,1.0256410256410258
+"Networking_bin=low, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.65,1.0,1.0256410256410258
+Certifications_bin=medium,Employability=Yes,0.6125,1.0,1.0256410256410258
+Internships_bin=medium,Employability=Yes,0.6125,1.0,1.0256410256410258
+"Certifications_bin=medium, Internships_bin=medium",Employability=Yes,0.6125,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low",Employability=Yes,0.6125,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low",Employability=Yes,0.6125,1.0,1.0256410256410258
+"Networking_bin=low, Internships_bin=medium",Employability=Yes,0.6125,1.0,1.0256410256410258
+"SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.6125,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.6125,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.6125,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, SoftSkills_bin=low",Employability=Yes,0.6125,1.0,1.0256410256410258
+"Networking_bin=low, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.6125,1.0,1.0256410256410258
+"Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.57,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.57,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.57,1.0,1.0256410256410258
+University_GPA_bin=good,Employability=Yes,0.535,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good",Employability=Yes,0.535,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.535,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.535,1.0,1.0256410256410258
+SAT_Score_bin=good,Employability=Yes,0.51,1.0,1.0256410256410258
+"Networking_bin=low, SAT_Score_bin=good",Employability=Yes,0.51,1.0,1.0256410256410258
+"SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.51,1.0,1.0256410256410258
+"Networking_bin=low, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.51,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high",Employability=Yes,0.465,1.0,1.0256410256410258
+"Projects_bin=high, Internships_bin=medium",Employability=Yes,0.465,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.465,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, Projects_bin=high",Employability=Yes,0.465,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.465,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.465,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.465,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=excellent",Employability=Yes,0.46,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good",Employability=Yes,0.46,1.0,1.0256410256410258
+"High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.46,1.0,1.0256410256410258
+"University_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.46,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.46,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.46,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.46,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.46,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, University_GPA_bin=good",Employability=Yes,0.46,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.46,1.0,1.0256410256410258
+"Networking_bin=low, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.46,1.0,1.0256410256410258
+"SoftSkills_bin=low, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.46,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.46,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.46,1.0,1.0256410256410258
+"University_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.45,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.45,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.45,1.0,1.0256410256410258
+SAT_Score_bin=excellent,Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, High_School_GPA_bin=excellent",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, SoftSkills_bin=low",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, Projects_bin=high",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, SoftSkills_bin=low",Employability=Yes,0.4275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.4275,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.38,1.0,1.0256410256410258
+"Projects_bin=high, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.38,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=good",Employability=Yes,0.375,1.0,1.0256410256410258
+"SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.375,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.375,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, SAT_Score_bin=good",Employability=Yes,0.375,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.375,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.375,1.0,1.0256410256410258
+"Networking_bin=low, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.375,1.0,1.0256410256410258
+"SoftSkills_bin=low, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.375,1.0,1.0256410256410258
+"University_GPA_bin=good, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.375,1.0,1.0256410256410258
+University_GPA_bin=excellent,Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, High_School_GPA_bin=excellent",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high",Employability=Yes,0.3425,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, SoftSkills_bin=low",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.3425,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent, High_School_GPA_bin=excellent",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, Projects_bin=high",Employability=Yes,0.3425,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, University_GPA_bin=excellent",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, SoftSkills_bin=low",Employability=Yes,0.3425,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, University_GPA_bin=excellent",Employability=Yes,0.3425,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.3425,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent, SoftSkills_bin=low",Employability=Yes,0.3425,1.0,1.0256410256410258
+Projects_bin=medium,Employability=Yes,0.32,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low",Employability=Yes,0.32,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low",Employability=Yes,0.32,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, SoftSkills_bin=low",Employability=Yes,0.32,1.0,1.0256410256410258
+"Projects_bin=high, University_GPA_bin=good",Employability=Yes,0.3125,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, University_GPA_bin=good",Employability=Yes,0.3125,1.0,1.0256410256410258
+"Projects_bin=high, Internships_bin=medium, University_GPA_bin=good",Employability=Yes,0.3125,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, University_GPA_bin=good",Employability=Yes,0.3125,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low, University_GPA_bin=good",Employability=Yes,0.3125,1.0,1.0256410256410258
+"University_GPA_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.3075,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.3075,1.0,1.0256410256410258
+"University_GPA_bin=good, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.3075,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.3075,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.3075,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.2875,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Networking_bin=low, SAT_Score_bin=good",Employability=Yes,0.2875,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.2875,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=good",Employability=Yes,0.2825,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, SAT_Score_bin=good",Employability=Yes,0.2825,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.2825,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good",Employability=Yes,0.24,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Networking_bin=low",Employability=Yes,0.24,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.24,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent",Employability=Yes,0.2375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=medium",Employability=Yes,0.2375,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, High_School_GPA_bin=excellent",Employability=Yes,0.2375,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Internships_bin=medium",Employability=Yes,0.2375,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Networking_bin=low",Employability=Yes,0.2375,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Projects_bin=high",Employability=Yes,0.2375,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, SoftSkills_bin=low",Employability=Yes,0.2375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.2375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.2375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.2375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.2375,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"Projects_bin=high, SAT_Score_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, SAT_Score_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"Projects_bin=high, High_School_GPA_bin=excellent, University_GPA_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Networking_bin=low, University_GPA_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.2275,1.0,1.0256410256410258
+"Projects_bin=high, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.2275,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, SAT_Score_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"Projects_bin=high, SAT_Score_bin=good, University_GPA_bin=good",Employability=Yes,0.2275,1.0,1.0256410256410258
+"SAT_Score_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.2225,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good",Employability=Yes,0.2225,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.2225,1.0,1.0256410256410258
+"High_School_GPA_bin=excellent, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.2225,1.0,1.0256410256410258
+"Networking_bin=low, SAT_Score_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.2225,1.0,1.0256410256410258
+"SoftSkills_bin=low, SAT_Score_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.2225,1.0,1.0256410256410258
+"University_GPA_bin=good, SAT_Score_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.2225,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, University_GPA_bin=good",Employability=Yes,0.2225,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.2225,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.2225,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.2025,1.0,1.0256410256410258
+Certifications_bin=high,Employability=Yes,0.19,1.0,1.0256410256410258
+Internships_bin=high,Employability=Yes,0.19,1.0,1.0256410256410258
+"Certifications_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Networking_bin=low, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Projects_bin=high, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Certifications_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Networking_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Projects_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Certifications_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"Networking_bin=low, Certifications_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"Projects_bin=high, Certifications_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Certifications_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"Certifications_bin=high, High_School_GPA_bin=excellent, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Certifications_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Certifications_bin=high, Networking_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Projects_bin=high, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Certifications_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Networking_bin=low, Certifications_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Projects_bin=high, Certifications_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Certifications_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent, Certifications_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Certifications_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, High_School_GPA_bin=excellent, Networking_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Projects_bin=high, Networking_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, Networking_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, SoftSkills_bin=low, Networking_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high, Networking_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, Projects_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"Internships_bin=high, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high, Projects_bin=high",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, University_GPA_bin=excellent",Employability=Yes,0.19,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high, SoftSkills_bin=low",Employability=Yes,0.19,1.0,1.0256410256410258
+Field_of_Study=Business,Employability=Yes,0.18,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low",Employability=Yes,0.18,1.0,1.0256410256410258
+"Field_of_Study=Business, SoftSkills_bin=low",Employability=Yes,0.18,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, SoftSkills_bin=low",Employability=Yes,0.18,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Projects_bin=medium, Internships_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Certifications_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=low, Internships_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Certifications_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=low, SoftSkills_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Internships_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Internships_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, Internships_bin=low",Employability=Yes,0.1725,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent",Employability=Yes,0.1525,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, High_School_GPA_bin=excellent",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, Networking_bin=low",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, University_GPA_bin=good",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, Networking_bin=low",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, Projects_bin=high",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, University_GPA_bin=excellent",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, SoftSkills_bin=low",Employability=Yes,0.1525,1.0,1.0256410256410258
+"University_GPA_bin=excellent, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"University_GPA_bin=excellent, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.1525,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, Internships_bin=medium",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, Internships_bin=medium",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, Networking_bin=low",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, SAT_Score_bin=good",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, SoftSkills_bin=low",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, University_GPA_bin=good",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.1475,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.1475,1.0,1.0256410256410258
+Field_of_Study=Engineering,Employability=Yes,0.145,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Engineering",Employability=Yes,0.145,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.145,1.0,1.0256410256410258
+"Networking_bin=low, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.145,1.0,1.0256410256410258
+"Projects_bin=high, SAT_Score_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.1425,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, University_GPA_bin=good",Employability=Yes,0.1425,1.0,1.0256410256410258
+Field_of_Study=Psychology,Employability=Yes,0.1375,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Psychology",Employability=Yes,0.1375,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Psychology",Employability=Yes,0.1375,1.0,1.0256410256410258
+"Networking_bin=low, SoftSkills_bin=low, Field_of_Study=Psychology",Employability=Yes,0.1375,1.0,1.0256410256410258
+"Certifications_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Certifications_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"Certifications_bin=low, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"Networking_bin=low, Certifications_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"Certifications_bin=low, SAT_Score_bin=good, SoftSkills_bin=low",Employability=Yes,0.135,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"Networking_bin=low, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"Projects_bin=medium, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+"SoftSkills_bin=low, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.135,1.0,1.0256410256410258
+Field_of_Study=Computer Science,Employability=Yes,0.1225,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Business",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Business, Internships_bin=medium",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Business, Projects_bin=high",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Networking_bin=low",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, SoftSkills_bin=low",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Business, Internships_bin=medium",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, Field_of_Study=Business",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low, Field_of_Study=Business",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Business, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, Projects_bin=high",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Business, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Networking_bin=low, SoftSkills_bin=low",Employability=Yes,0.1225,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, High_School_GPA_bin=excellent",Employability=Yes,0.12,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Projects_bin=high",Employability=Yes,0.12,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Networking_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.12,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.12,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.12,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Networking_bin=low, Projects_bin=high",Employability=Yes,0.12,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.12,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Computer Science, High_School_GPA_bin=excellent",Employability=Yes,0.115,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Computer Science, High_School_GPA_bin=excellent",Employability=Yes,0.115,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, SoftSkills_bin=low, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"University_GPA_bin=excellent, SoftSkills_bin=low, Field_of_Study=Computer Science",Employability=Yes,0.115,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Engineering",Employability=Yes,0.1125,1.0,1.0256410256410258
+"Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.1125,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Engineering",Employability=Yes,0.1125,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.1125,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, Field_of_Study=Engineering",Employability=Yes,0.1125,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.1125,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.1125,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.1125,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, Field_of_Study=Engineering",Employability=Yes,0.1125,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.1125,1.0,1.0256410256410258
+Field_of_Study=Law,Employability=Yes,0.11,1.0,1.0256410256410258
+Field_of_Study=Marketing,Employability=Yes,0.11,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Law",Employability=Yes,0.11,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Law",Employability=Yes,0.11,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Marketing",Employability=Yes,0.11,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.11,1.0,1.0256410256410258
+"Networking_bin=low, SoftSkills_bin=low, Field_of_Study=Law",Employability=Yes,0.11,1.0,1.0256410256410258
+"Networking_bin=low, SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.11,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Psychology",Employability=Yes,0.1075,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, Field_of_Study=Business",Employability=Yes,0.1075,1.0,1.0256410256410258
+"Field_of_Study=Business, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.1075,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, Field_of_Study=Psychology",Employability=Yes,0.1075,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low, Field_of_Study=Psychology",Employability=Yes,0.1075,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=good",Employability=Yes,0.105,1.0,1.0256410256410258
+"Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.105,1.0,1.0256410256410258
+"Field_of_Study=Law, SAT_Score_bin=good",Employability=Yes,0.105,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Law",Employability=Yes,0.105,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, University_GPA_bin=good",Employability=Yes,0.105,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.105,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.105,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.105,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Law, SAT_Score_bin=good",Employability=Yes,0.105,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, Field_of_Study=Law",Employability=Yes,0.105,1.0,1.0256410256410258
+"Field_of_Study=Law, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.105,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Law, SAT_Score_bin=good",Employability=Yes,0.105,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low, Field_of_Study=Law",Employability=Yes,0.105,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Law",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Marketing",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=good",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, Field_of_Study=Law",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low, Field_of_Study=Law",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, Field_of_Study=Marketing",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, SAT_Score_bin=good",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Field_of_Study=Business, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.1025,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.1025,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.1025,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Law, SAT_Score_bin=good",Employability=Yes,0.1,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, Field_of_Study=Law",Employability=Yes,0.1,1.0,1.0256410256410258
+"Field_of_Study=Law, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.1,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.1,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=excellent",Employability=Yes,0.0975,1.0,1.0256410256410258
+"SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=medium",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=low, University_GPA_bin=medium",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Field_of_Study=Business, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Networking_bin=low, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0975,1.0,1.0256410256410258
+"SoftSkills_bin=low, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, University_GPA_bin=medium",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=medium, Internships_bin=low",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, University_GPA_bin=medium",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, University_GPA_bin=medium",Employability=Yes,0.0975,1.0,1.0256410256410258
+"Field_of_Study=Business, Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.0925,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.09,1.0,1.0256410256410258
+Field_of_Study=Medicine,Employability=Yes,0.0875,1.0,1.0256410256410258
+"High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Networking_bin=low",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Field_of_Study=Medicine, SoftSkills_bin=low",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, Field_of_Study=Business",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.0875,1.0,1.0256410256410258
+"High_School_GPA_bin=excellent, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Networking_bin=low, High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0875,1.0,1.0256410256410258
+"SoftSkills_bin=low, High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Networking_bin=low, SoftSkills_bin=low",Employability=Yes,0.0875,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Certifications_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Internships_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Medicine, High_School_GPA_bin=excellent",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Projects_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Projects_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=good",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Certifications_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Internships_bin=high, Certifications_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Networking_bin=low, Certifications_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Projects_bin=high, Certifications_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Certifications_bin=high, Field_of_Study=Computer Science",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Certifications_bin=high, SoftSkills_bin=low",Employability=Yes,0.085,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Certifications_bin=high, Field_of_Study=Computer Science",Employability=Yes,0.085,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, Projects_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, University_GPA_bin=good",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Internships_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Internships_bin=high, Networking_bin=low",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Internships_bin=high, Projects_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, Field_of_Study=Computer Science",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Internships_bin=high, SoftSkills_bin=low",Employability=Yes,0.085,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high, Field_of_Study=Computer Science",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Networking_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Projects_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Medicine, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Networking_bin=low, Projects_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.085,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.085,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.085,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Networking_bin=low, Projects_bin=high",Employability=Yes,0.085,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Projects_bin=high, SAT_Score_bin=good",Employability=Yes,0.085,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Projects_bin=high, SoftSkills_bin=low",Employability=Yes,0.085,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Projects_bin=high, University_GPA_bin=good",Employability=Yes,0.085,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.085,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, University_GPA_bin=good",Employability=Yes,0.085,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, University_GPA_bin=good",Employability=Yes,0.085,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.085,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good",Employability=Yes,0.0825,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0825,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Medicine",Employability=Yes,0.0825,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Business, High_School_GPA_bin=excellent",Employability=Yes,0.0825,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.0825,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, Networking_bin=low",Employability=Yes,0.0825,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, SoftSkills_bin=low",Employability=Yes,0.0825,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0825,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.0825,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, High_School_GPA_bin=excellent, Field_of_Study=Medicine",Employability=Yes,0.0825,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, Field_of_Study=Medicine",Employability=Yes,0.0825,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, Field_of_Study=Medicine",Employability=Yes,0.0825,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, SoftSkills_bin=low, Field_of_Study=Medicine",Employability=Yes,0.0825,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.08,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Engineering",Employability=Yes,0.08,1.0,1.0256410256410258
+"Field_of_Study=Psychology, Internships_bin=medium",Employability=Yes,0.08,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=excellent",Employability=Yes,0.08,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, Field_of_Study=Engineering",Employability=Yes,0.08,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, Field_of_Study=Engineering",Employability=Yes,0.08,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Psychology, Internships_bin=medium",Employability=Yes,0.08,1.0,1.0256410256410258
+"Certifications_bin=medium, Networking_bin=low, Field_of_Study=Psychology",Employability=Yes,0.08,1.0,1.0256410256410258
+"Certifications_bin=medium, SoftSkills_bin=low, Field_of_Study=Psychology",Employability=Yes,0.08,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, High_School_GPA_bin=excellent",Employability=Yes,0.08,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.08,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.08,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, Field_of_Study=Engineering",Employability=Yes,0.08,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.08,1.0,1.0256410256410258
+"Field_of_Study=Psychology, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.08,1.0,1.0256410256410258
+"Field_of_Study=Psychology, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.08,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.08,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.08,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.08,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, High_School_GPA_bin=excellent",Employability=Yes,0.08,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.08,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Engineering",Employability=Yes,0.0775,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Medicine",Employability=Yes,0.0775,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.0775,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0775,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0775,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.0775,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, Field_of_Study=Engineering",Employability=Yes,0.0775,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0775,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.0775,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.0775,1.0,1.0256410256410258
+"University_GPA_bin=excellent, High_School_GPA_bin=excellent, Field_of_Study=Medicine",Employability=Yes,0.0775,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, Field_of_Study=Medicine",Employability=Yes,0.0775,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high, Field_of_Study=Medicine",Employability=Yes,0.0775,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent, Field_of_Study=Medicine",Employability=Yes,0.0775,1.0,1.0256410256410258
+"University_GPA_bin=excellent, SoftSkills_bin=low, Field_of_Study=Medicine",Employability=Yes,0.0775,1.0,1.0256410256410258
+"Field_of_Study=Psychology, University_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.0775,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0775,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0775,1.0,1.0256410256410258
+"University_GPA_bin=good, Certifications_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"High_School_GPA_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.075,1.0,1.0256410256410258
+"University_GPA_bin=good, Internships_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, Certifications_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"University_GPA_bin=good, Certifications_bin=low, Internships_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, Certifications_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, Certifications_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"University_GPA_bin=good, Certifications_bin=low, SAT_Score_bin=good",Employability=Yes,0.075,1.0,1.0256410256410258
+"University_GPA_bin=good, Certifications_bin=low, SoftSkills_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.075,1.0,1.0256410256410258
+"Field_of_Study=Psychology, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.075,1.0,1.0256410256410258
+"Networking_bin=low, High_School_GPA_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.075,1.0,1.0256410256410258
+"SoftSkills_bin=low, High_School_GPA_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.075,1.0,1.0256410256410258
+"University_GPA_bin=good, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.075,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, Internships_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=good, Internships_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, Internships_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"University_GPA_bin=good, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.075,1.0,1.0256410256410258
+"University_GPA_bin=good, SoftSkills_bin=low, Internships_bin=low",Employability=Yes,0.075,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Law",Employability=Yes,0.0725,1.0,1.0256410256410258
+"SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0725,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.0725,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, SAT_Score_bin=good",Employability=Yes,0.0725,1.0,1.0256410256410258
+"Field_of_Study=Business, Projects_bin=high, University_GPA_bin=good",Employability=Yes,0.0725,1.0,1.0256410256410258
+"High_School_GPA_bin=excellent, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.0725,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, Field_of_Study=Law",Employability=Yes,0.0725,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low, Field_of_Study=Law",Employability=Yes,0.0725,1.0,1.0256410256410258
+"Networking_bin=low, SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0725,1.0,1.0256410256410258
+"SoftSkills_bin=low, SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0725,1.0,1.0256410256410258
+"University_GPA_bin=good, High_School_GPA_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.0725,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0725,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Marketing",Employability=Yes,0.07,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Business, SAT_Score_bin=good",Employability=Yes,0.07,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, Field_of_Study=Law",Employability=Yes,0.07,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, Field_of_Study=Marketing",Employability=Yes,0.07,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.07,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.07,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.07,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, Field_of_Study=Marketing",Employability=Yes,0.07,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.07,1.0,1.0256410256410258
+"University_GPA_bin=good, SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.07,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=excellent",Employability=Yes,0.0675,1.0,1.0256410256410258
+"SAT_Score_bin=good, Field_of_Study=Engineering",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=good, Field_of_Study=Engineering",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Certifications_bin=medium",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=excellent, High_School_GPA_bin=excellent",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=excellent, Networking_bin=low",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=excellent, Projects_bin=high",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=excellent, SoftSkills_bin=low",Employability=Yes,0.0675,1.0,1.0256410256410258
+"SAT_Score_bin=good, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Networking_bin=low, SAT_Score_bin=good, Field_of_Study=Engineering",Employability=Yes,0.0675,1.0,1.0256410256410258
+"SAT_Score_bin=good, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.0675,1.0,1.0256410256410258
+"SAT_Score_bin=good, University_GPA_bin=good, Field_of_Study=Engineering",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Law, SAT_Score_bin=good",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Law, University_GPA_bin=good",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Projects_bin=high, High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0675,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.0675,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Engineering",Employability=Yes,0.065,1.0,1.0256410256410258
+"Field_of_Study=Law, High_School_GPA_bin=excellent",Employability=Yes,0.065,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.065,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.065,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, Field_of_Study=Engineering",Employability=Yes,0.065,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high, Field_of_Study=Engineering",Employability=Yes,0.065,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent, Field_of_Study=Engineering",Employability=Yes,0.065,1.0,1.0256410256410258
+"University_GPA_bin=excellent, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.065,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Law, High_School_GPA_bin=excellent",Employability=Yes,0.065,1.0,1.0256410256410258
+"SoftSkills_bin=low, Field_of_Study=Law, High_School_GPA_bin=excellent",Employability=Yes,0.065,1.0,1.0256410256410258
+"Internships_bin=medium, SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.065,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0625,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Law, High_School_GPA_bin=excellent",Employability=Yes,0.0625,1.0,1.0256410256410258
+"High_School_GPA_bin=excellent, Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.0625,1.0,1.0256410256410258
+"University_GPA_bin=good, High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0625,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Networking_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0625,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0625,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SoftSkills_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0625,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Psychology",Employability=Yes,0.06,1.0,1.0256410256410258
+"University_GPA_bin=medium, SAT_Score_bin=good",Employability=Yes,0.06,1.0,1.0256410256410258
+"Certifications_bin=low, University_GPA_bin=medium, SAT_Score_bin=good",Employability=Yes,0.06,1.0,1.0256410256410258
+"Certifications_bin=medium, Projects_bin=high, Field_of_Study=Psychology",Employability=Yes,0.06,1.0,1.0256410256410258
+"SAT_Score_bin=good, Field_of_Study=Law, High_School_GPA_bin=excellent",Employability=Yes,0.06,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Law, High_School_GPA_bin=excellent",Employability=Yes,0.06,1.0,1.0256410256410258
+"Projects_bin=high, High_School_GPA_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.06,1.0,1.0256410256410258
+"Field_of_Study=Psychology, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.06,1.0,1.0256410256410258
+"Networking_bin=low, Projects_bin=high, Field_of_Study=Psychology",Employability=Yes,0.06,1.0,1.0256410256410258
+"Projects_bin=high, SoftSkills_bin=low, Field_of_Study=Psychology",Employability=Yes,0.06,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=medium, SAT_Score_bin=good",Employability=Yes,0.06,1.0,1.0256410256410258
+"University_GPA_bin=medium, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.06,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=medium, SAT_Score_bin=good",Employability=Yes,0.06,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=medium, SAT_Score_bin=good",Employability=Yes,0.06,1.0,1.0256410256410258
+"SoftSkills_bin=low, University_GPA_bin=medium, SAT_Score_bin=good",Employability=Yes,0.06,1.0,1.0256410256410258
+"Certifications_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Business",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Internships_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Certifications_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Certifications_bin=low, Internships_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Networking_bin=low, Certifications_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Field_of_Study=Psychology, SoftSkills_bin=low, Certifications_bin=low",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, University_GPA_bin=good",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Field_of_Study=Business",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, Field_of_Study=Business",Employability=Yes,0.0575,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Internships_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Networking_bin=low, Internships_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Projects_bin=medium, Internships_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"SoftSkills_bin=low, Internships_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"University_GPA_bin=good, Projects_bin=high, Field_of_Study=Psychology",Employability=Yes,0.0575,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Certifications_bin=high",Employability=Yes,0.055,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Arts",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Internships_bin=high",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Certifications_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Internships_bin=high, Certifications_bin=high",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Networking_bin=low, Certifications_bin=high",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Projects_bin=high, Certifications_bin=high",Employability=Yes,0.055,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Certifications_bin=high, Field_of_Study=Medicine",Employability=Yes,0.055,1.0,1.0256410256410258
+"Certifications_bin=high, SoftSkills_bin=low, Field_of_Study=Medicine",Employability=Yes,0.055,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Certifications_bin=high, Field_of_Study=Medicine",Employability=Yes,0.055,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Arts, Certifications_bin=low",Employability=Yes,0.055,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Field_of_Study=Arts",Employability=Yes,0.055,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Arts, Internships_bin=low",Employability=Yes,0.055,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Field_of_Study=Arts",Employability=Yes,0.055,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Arts, SoftSkills_bin=low",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Business, Projects_bin=high, SAT_Score_bin=good",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Internships_bin=high, High_School_GPA_bin=excellent",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Internships_bin=high, Networking_bin=low",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Internships_bin=high, Projects_bin=high",Employability=Yes,0.055,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, Field_of_Study=Medicine",Employability=Yes,0.055,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Internships_bin=high, SoftSkills_bin=low",Employability=Yes,0.055,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high, Field_of_Study=Medicine",Employability=Yes,0.055,1.0,1.0256410256410258
+"Certifications_bin=low, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0525,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Field_of_Study=Business",Employability=Yes,0.0525,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Field_of_Study=Business",Employability=Yes,0.0525,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=excellent, Internships_bin=medium",Employability=Yes,0.0525,1.0,1.0256410256410258
+"Internships_bin=low, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0525,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=excellent",Employability=Yes,0.05,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=excellent, High_School_GPA_bin=excellent",Employability=Yes,0.05,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=excellent, Networking_bin=low",Employability=Yes,0.05,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=excellent, Projects_bin=high",Employability=Yes,0.05,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=excellent, University_GPA_bin=excellent",Employability=Yes,0.05,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=excellent, SoftSkills_bin=low",Employability=Yes,0.05,1.0,1.0256410256410258
+"SAT_Score_bin=good, Field_of_Study=Marketing, High_School_GPA_bin=excellent",Employability=Yes,0.05,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, Field_of_Study=Psychology",Employability=Yes,0.05,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.0475,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Business, SAT_Score_bin=good",Employability=Yes,0.0475,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Engineering, University_GPA_bin=good",Employability=Yes,0.0475,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Field_of_Study=Law",Employability=Yes,0.045,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Field_of_Study=Engineering",Employability=Yes,0.045,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.045,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.045,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Law, High_School_GPA_bin=excellent",Employability=Yes,0.045,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Networking_bin=low, Field_of_Study=Law",Employability=Yes,0.045,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Field_of_Study=Law, SAT_Score_bin=good",Employability=Yes,0.045,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SoftSkills_bin=low, Field_of_Study=Law",Employability=Yes,0.045,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, Field_of_Study=Law",Employability=Yes,0.045,1.0,1.0256410256410258
+"Projects_bin=high, Field_of_Study=Marketing, University_GPA_bin=good",Employability=Yes,0.045,1.0,1.0256410256410258
+"Field_of_Study=Psychology, SAT_Score_bin=good, Internships_bin=medium",Employability=Yes,0.045,1.0,1.0256410256410258
+"Field_of_Study=Business, Certifications_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Field_of_Study=Business, Internships_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, Certifications_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Field_of_Study=Business, Certifications_bin=low, Internships_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, Certifications_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=low, Field_of_Study=Business",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Field_of_Study=Business, Certifications_bin=low, SoftSkills_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Arts, University_GPA_bin=medium",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, Internships_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, Internships_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Projects_bin=medium, Internships_bin=low, Field_of_Study=Business",Employability=Yes,0.0425,1.0,1.0256410256410258
+"Field_of_Study=Business, SoftSkills_bin=low, Internships_bin=low",Employability=Yes,0.0425,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Field_of_Study=Engineering",Employability=Yes,0.04,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Marketing",Employability=Yes,0.04,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, Field_of_Study=Business",Employability=Yes,0.04,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, Field_of_Study=Engineering",Employability=Yes,0.04,1.0,1.0256410256410258
+"Certifications_bin=medium, High_School_GPA_bin=good, Field_of_Study=Law",Employability=Yes,0.04,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, Internships_bin=medium",Employability=Yes,0.04,1.0,1.0256410256410258
+"University_GPA_bin=good, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.04,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.04,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Networking_bin=low, Field_of_Study=Engineering",Employability=Yes,0.04,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SAT_Score_bin=good, Field_of_Study=Engineering",Employability=Yes,0.04,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.04,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, Field_of_Study=Engineering",Employability=Yes,0.04,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.04,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Field_of_Study=Marketing",Employability=Yes,0.04,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.04,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.04,1.0,1.0256410256410258
+"High_School_GPA_bin=excellent, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.04,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Computer Science",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Internships_bin=medium",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Law",Employability=Yes,0.0375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=medium",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=medium, Certifications_bin=low",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Computer Science, Internships_bin=medium",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Computer Science, Networking_bin=low",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Computer Science, SoftSkills_bin=low",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Field_of_Study=Law",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Law, SAT_Score_bin=good",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, Field_of_Study=Law",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, Field_of_Study=Law",Employability=Yes,0.0375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.0375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.0375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, Field_of_Study=Marketing",Employability=Yes,0.0375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, Field_of_Study=Marketing",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, SAT_Score_bin=medium",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=medium, Internships_bin=low",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=medium, Networking_bin=low",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=medium, SoftSkills_bin=low",Employability=Yes,0.0375,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=medium, University_GPA_bin=medium",Employability=Yes,0.0375,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.035,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, Field_of_Study=Business",Employability=Yes,0.035,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Computer Science, High_School_GPA_bin=excellent",Employability=Yes,0.035,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Computer Science, Projects_bin=high",Employability=Yes,0.035,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.035,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.035,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.035,1.0,1.0256410256410258
+"Field_of_Study=Computer Science, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.035,1.0,1.0256410256410258
+"SAT_Score_bin=good, Projects_bin=high, Field_of_Study=Engineering",Employability=Yes,0.035,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, High_School_GPA_bin=excellent, Field_of_Study=Psychology",Employability=Yes,0.035,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, Field_of_Study=Psychology",Employability=Yes,0.035,1.0,1.0256410256410258
+"Field_of_Study=Psychology, SAT_Score_bin=excellent, Internships_bin=medium",Employability=Yes,0.035,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Networking_bin=low, Field_of_Study=Psychology",Employability=Yes,0.035,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Projects_bin=high, Field_of_Study=Psychology",Employability=Yes,0.035,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, SoftSkills_bin=low, Field_of_Study=Psychology",Employability=Yes,0.035,1.0,1.0256410256410258
+"Certifications_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Medicine",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Arts, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Internships_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Internships_bin=medium",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Certifications_bin=high, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Internships_bin=high, Certifications_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Networking_bin=low, Certifications_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=high, Certifications_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Certifications_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Certifications_bin=high, Field_of_Study=Engineering, SoftSkills_bin=low",Employability=Yes,0.0325,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Certifications_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Arts, Certifications_bin=low, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Business, Certifications_bin=low, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, Field_of_Study=Law",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, Field_of_Study=Marketing",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Medicine, Internships_bin=medium",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Medicine, Networking_bin=low",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Medicine, SoftSkills_bin=low",Employability=Yes,0.0325,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Field_of_Study=Arts, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Arts, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Networking_bin=low, Field_of_Study=Arts, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Arts, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Arts, SoftSkills_bin=low, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Business, Internships_bin=low, SAT_Score_bin=good",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, Field_of_Study=Business",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Internships_bin=high, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Internships_bin=high, Field_of_Study=Engineering, Networking_bin=low",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Internships_bin=high, Projects_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Internships_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Internships_bin=high, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Internships_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.0325,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Engineering, Internships_bin=medium",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Networking_bin=low, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=good, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, SoftSkills_bin=low, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=good, Field_of_Study=Engineering",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Law, Internships_bin=medium",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Projects_bin=high, SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Networking_bin=low, Internships_bin=medium",Employability=Yes,0.0325,1.0,1.0256410256410258
+"Field_of_Study=Medicine, SoftSkills_bin=low, Internships_bin=medium",Employability=Yes,0.0325,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0325,1.0,1.0256410256410258
+"University_GPA_bin=good, Certifications_bin=low, Field_of_Study=Psychology",Employability=Yes,0.03,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Field_of_Study=Computer Science",Employability=Yes,0.03,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, Field_of_Study=Computer Science",Employability=Yes,0.03,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Medicine, High_School_GPA_bin=excellent",Employability=Yes,0.03,1.0,1.0256410256410258
+"Certifications_bin=medium, Field_of_Study=Medicine, Projects_bin=high",Employability=Yes,0.03,1.0,1.0256410256410258
+"Field_of_Study=Business, SAT_Score_bin=good, High_School_GPA_bin=excellent",Employability=Yes,0.03,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, Projects_bin=high",Employability=Yes,0.03,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Computer Science, Internships_bin=medium",Employability=Yes,0.03,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Computer Science, Internships_bin=medium",Employability=Yes,0.03,1.0,1.0256410256410258
+"Field_of_Study=Medicine, High_School_GPA_bin=excellent, Internships_bin=medium",Employability=Yes,0.03,1.0,1.0256410256410258
+"Field_of_Study=Medicine, Projects_bin=high, Internships_bin=medium",Employability=Yes,0.03,1.0,1.0256410256410258
+"University_GPA_bin=good, Internships_bin=low, Field_of_Study=Psychology",Employability=Yes,0.03,1.0,1.0256410256410258
+"University_GPA_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.0275,1.0,1.0256410256410258
+"Certifications_bin=low, University_GPA_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.0275,1.0,1.0256410256410258
+"Certifications_bin=medium, SAT_Score_bin=excellent, Field_of_Study=Medicine",Employability=Yes,0.0275,1.0,1.0256410256410258
+"SAT_Score_bin=good, Field_of_Study=Engineering, High_School_GPA_bin=excellent",Employability=Yes,0.0275,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Projects_bin=high, Field_of_Study=Law",Employability=Yes,0.0275,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, Field_of_Study=Medicine, Internships_bin=medium",Employability=Yes,0.0275,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.0275,1.0,1.0256410256410258
+"University_GPA_bin=medium, Internships_bin=low, Field_of_Study=Psychology",Employability=Yes,0.0275,1.0,1.0256410256410258
+"Networking_bin=low, University_GPA_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.0275,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.0275,1.0,1.0256410256410258
+"SoftSkills_bin=low, University_GPA_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.0275,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=medium",Employability=Yes,0.025,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.025,1.0,1.0256410256410258
+"Field_of_Study=Business, Certifications_bin=low, University_GPA_bin=medium",Employability=Yes,0.025,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.025,1.0,1.0256410256410258
+"Field_of_Study=Business, High_School_GPA_bin=good, University_GPA_bin=medium",Employability=Yes,0.025,1.0,1.0256410256410258
+"Field_of_Study=Business, University_GPA_bin=medium, Internships_bin=low",Employability=Yes,0.025,1.0,1.0256410256410258
+"Field_of_Study=Business, Networking_bin=low, University_GPA_bin=medium",Employability=Yes,0.025,1.0,1.0256410256410258
+"Projects_bin=medium, University_GPA_bin=medium, Field_of_Study=Business",Employability=Yes,0.025,1.0,1.0256410256410258
+"Field_of_Study=Business, SoftSkills_bin=low, University_GPA_bin=medium",Employability=Yes,0.025,1.0,1.0256410256410258
+"University_GPA_bin=excellent, High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.025,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Marketing, Internships_bin=medium",Employability=Yes,0.025,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Networking_bin=low, Field_of_Study=Marketing",Employability=Yes,0.025,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Projects_bin=high, Field_of_Study=Marketing",Employability=Yes,0.025,1.0,1.0256410256410258
+"SAT_Score_bin=excellent, University_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.025,1.0,1.0256410256410258
+"University_GPA_bin=excellent, SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.025,1.0,1.0256410256410258
+"Projects_bin=high, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.025,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0225,1.0,1.0256410256410258
+"Certifications_bin=medium, University_GPA_bin=excellent, Field_of_Study=Medicine",Employability=Yes,0.0225,1.0,1.0256410256410258
+"Projects_bin=medium, SAT_Score_bin=medium, Field_of_Study=Arts",Employability=Yes,0.0225,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Projects_bin=high, Field_of_Study=Engineering",Employability=Yes,0.0225,1.0,1.0256410256410258
+"High_School_GPA_bin=good, Networking_bin=low, Field_of_Study=Marketing",Employability=Yes,0.0225,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SAT_Score_bin=good, Field_of_Study=Marketing",Employability=Yes,0.0225,1.0,1.0256410256410258
+"High_School_GPA_bin=good, SoftSkills_bin=low, Field_of_Study=Marketing",Employability=Yes,0.0225,1.0,1.0256410256410258
+"University_GPA_bin=excellent, Field_of_Study=Medicine, Internships_bin=medium",Employability=Yes,0.0225,1.0,1.0256410256410258
+"University_GPA_bin=medium, SAT_Score_bin=good, Field_of_Study=Psychology",Employability=Yes,0.0225,1.0,1.0256410256410258
+"Projects_bin=medium, Certifications_bin=medium, Field_of_Study=Psychology",Employability=Yes,0.02,1.0,1.0256410256410258
+"Field_of_Study=Arts, University_GPA_bin=medium, SAT_Score_bin=good",Employability=Yes,0.02,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Law, High_School_GPA_bin=excellent",Employability=Yes,0.02,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=excellent, Field_of_Study=Marketing",Employability=Yes,0.02,1.0,1.0256410256410258
+"Projects_bin=medium, High_School_GPA_bin=good, Field_of_Study=Marketing",Employability=Yes,0.02,1.0,1.0256410256410258
+"High_School_GPA_bin=good, University_GPA_bin=good, Field_of_Study=Marketing",Employability=Yes,0.02,1.0,1.0256410256410258
+"Projects_bin=medium, Field_of_Study=Psychology, Internships_bin=medium",Employability=Yes,0.02,1.0,1.0256410256410258
+Networking_bin=low,Employability=Yes,0.975,0.975,1.0
+SoftSkills_bin=low,Employability=Yes,0.975,0.975,1.0
+"Networking_bin=low, SoftSkills_bin=low",Employability=Yes,0.975,0.975,1.0

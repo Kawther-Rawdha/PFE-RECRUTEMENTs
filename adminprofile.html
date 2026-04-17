@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FindJob | Professional Opportunities</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/adminPro.css') }}">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+        <!-- Logo cliquable vers la home page -->
+<header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+
+    <!-- NAVIGATION-->
+        <nav>
+<a href="{{url_for('admindashboard')}}">Dashboard</a>
+ <a href="{{url_for('managestudents')}}">Student Management</a>
+ <a href="{{url_for('companylogin')}}">Company Management</a>
+ <a href="{{url_for('logout')}}">Log Out</a>
+        </nav>
+    </header>
+
+  <div class="section">
+  <div class="card">
+    <h3>Total Students :</h3>
+       {{nb_student}}
+  </div>
+
+  <div class="card">
+    <h3>Total Company :</h3>
+      {{nb_company}}
+  </div>
+    
+  <div class="card">
+    <h3>Jobs :</h3>
+       {{nb_job}}
+  </div>
+   <div>
+    {% for student in students %}
+    <div>
+    <p>{{student.fullname}}</p>
+    <a href="{{url_for('chats',student_id=student.id)}}"><button>Contact</button></a>
+    </div>
+    {% endfor %}
+</div>     
+
+</div>   
+</body>
+</html>

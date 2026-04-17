@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FindJob | Log In</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/studentlogin.css') }}" rel="stylesheet">
+</head>
+<body>
+<header>
+ <a href="{{url_for('home')}}">
+<img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+     <h1>Find<span class="h1a">Job</span></h1>
+  </a>
+</header>
+
+<div class="choisi">
+    <h2>Log In</h2>
+    <h3>Welcome back! Please enter your details.</h3>
+
+    <form method="POST" action="{{ url_for('studentlogin') }}">
+
+    {{ form.hidden_tag() }}
+    <div class="input-control">
+        {{ form.register_number.label }}
+        {{ form.register_number(placeholder="Enter your register number") }}
+        <img src="{{ url_for('static', filename='images/keyboard.svg') }}" width="25" id="mail_icon">
+        {% for error in form.register_number.errors %}
+            <span class="error">{{ error }}</span>
+        {% endfor %}
+    </div>
+
+    <div class="input-control password-container">
+        {{ form.password.label }}
+        {{ form.password(placeholder="Enter your password",id="passwordInput") }}
+        <img src="{{ url_for('static', filename='images/eyeClose.png') }}" class="eye-icon" id="icon1">
+        {% for error in form.password.errors %}
+            <span class="error">{{ error }}</span>
+        {% endfor %}
+    </div>  
+      
+    {{ form.submit(id="login-btn", class_="login-btn") }}
+</form>
+<div class="footer-text">
+            Secure login • Encrypted data • Privacy protected
+ </div>
+</div>
+
+ 
+<script src="{{ url_for('static', filename='js/login.js') }}"></script>
+
+</body>
+</html>

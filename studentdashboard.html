@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head> <title>Student | Dashboard</title></head>
+    <body>
+    <header>
+        <nav>
+            <a href="{{url_for('studentdashboard')}}">Dashboard</a>
+            <a href="{{url_for('studentprofile')}}">Update profile</a>
+            <a href="{{url_for('student_cv')}}">Cv</a>
+            <a href="{{url_for('chats',student_id=current_user.id)}}">Messages</a>
+            <a href="{{url_for('logout')}}">Logout</a>
+        </nav>
+    </header>
+
+        <div class="nb_section">
+            <p><strong>Internships :{{nb_internships}}</strong></p>
+            <p><strong>Projects : {{nb_projects}}</strong></p>
+            <p><strong>Skills : {{nb_skills}}</strong></p>
+            <p><strong>Certafication : {{nb_certifications}}</strong></p>
+        </div>
+        <div class="card score">
+        Employability Score: {{percentage}}%
+    </div>
+
+    <div class="card">
+        <h3>AI Insights</h3>
+
+        {% if insights %}
+            <ul>
+            {% for insight in insights %}
+                <li>{{ insight }}</li>
+            {% endfor %}
+            </ul>
+        {% else %}
+            <p>No insights available</p>
+        {% endif %}
+    </div>
+    </body>
+   
+
+</html>

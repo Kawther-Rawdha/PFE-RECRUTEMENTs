@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Chat</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.0/socket.io.js"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded',function(){
+                var socket=io();
+                var username='';
+                var room="student_{{student_id}}"
+                while (!username){
+                   username=prompt("Please enter username") 
+                }
+                socket.emit('join',{
+                    username:username,
+                    room:room
+               })
+                socket.on('chat_message',function(msg){
+                var li =document.createElement('li');
+                li.appendChild(document.createTextNode(msg));
+                document.getElementById('messages').appendChild(li);
+
+                });
+                function sendMessage(){
+                    var input=document.getElementById('message')
+                    var msg=username +":"+input.value;
+                    socket.emit('chat_message',{
+                    room:room,
+                    msg:msg
+                    })
+                     input.value="";
+                    toggleButton();
+                }
+
+                document.getElementById('send_button').onclick=function(){
+                    sendMessage();
+                };
+
+                document.getElementById('message').onkeyup=function(event){
+                    toggleButton();
+                    if(event.key=="Enter"){
+                        sendMessage();
+                    }
+                };
+
+                function toggleButton(){
+                    var messageInput=document.getElementById('message').value;
+                    document.getElementById("send_button").disabled=messageInput.trim()===''
+                }
+
+                toggleButton();
+            })
+        </script>
+    </head>
+    <body>
+        <h1> Welcom to chat room</h1>
+        <ul id="messages"></ul>
+        <input   id="message"   type="text" autocomplete="off">
+        <button id="send_button">Send</button>
+    </body>
+</html>

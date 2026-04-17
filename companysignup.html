@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>FindJob |Sign Up</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/adminsignup.css') }}" rel="stylesheet">
+</head>
+<body>
+     
+<header>
+ <a href="{{url_for('home')}}">
+<img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+     <h1>Find<span class="h1a">Job</span></h1>
+  </a>
+</header>
+
+<div class="form-card">
+    <form method="POST" action="{{url_for('companysignup')}}">
+<h1>Sign Up</h1>
+
+    {{ form.hidden_tag() }}
+
+                           <!--   Full name            -->
+<h3>Personal information</h3>
+{{ form.company_name.label }}
+{{ form.company_name(placeholder="enter your name") }}
+{% for error in form.company_name.errors %}
+   <span class="error">{{ error }}</span>
+{% endfor %}
+
+                           <!--  Email           -->
+
+{{ form.email.label }}
+<div class="icon-container">
+    {{ form.email(placeholder="email@gmail.com") }}
+    <img src="{{url_for('static',filename='images/mail.png')}}">
+    {% for error in form.email.errors %}
+       <span class="error">{{ error }}</span>
+   {% endfor %}
+</div>
+
+                           <!--     Access code         -->
+
+
+<div class="icon-container" id="passwordInput">
+      {{form.password.label}}
+
+    {{ form.password(placeholder="enter your password") }}
+    <img src="{{url_for('static',filename='images/eyeClose.png')}}"class="eye-icon" id="icon1" title="Show">
+    {% for error in form.password.errors %}
+       <span class="error">{{ error }}</span>
+    {% endfor %}
+</div>
+<h3>Social media</h3>
+
+
+                           <!--   Signup btn           -->
+
+<div class="signup-btn"> {{form.submit(class="signup-btn")}} </div>
+
+ <div class="footer-text">
+            Secure login • Encrypted data • Privacy protected
+ </div>
+</form>
+</div>
+
+<script src="{{url_for('static',filename='js/login.js')}}"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+</body>
+
+
+</html>

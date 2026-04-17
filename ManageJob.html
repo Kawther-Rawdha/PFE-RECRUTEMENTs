@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CompanyDahbored</title>
+                <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/manageJob.css') }}">
+
+    </head>
+    <body>
+        <header>
+            <nav>
+                <a href="{{url_for('CompanyDashbored')}}">   Dashbored </a>
+                <a href="{{url_for('mangeJob')}}">   Job Mangment </a>
+                <a href="{{url_for('logout')}}">Loug Out</a>
+            </nav>
+        </header>
+        <form action="{{url_for('mangeJob')}}" method="POST">
+            {{form.hidden_tag()}}
+        </form>    
+    <div class="add-btn-container">
+        <a href="{{url_for('addJob')}}" class="btn">Add Job</a>
+        <a href="{{url_for('mangeJob')}}"><button >Annuler</button></a>
+    </div>
+
+    
+
+
+            <table border="1">
+                <th> Title</th>
+                <th>Description</th>
+                <th>Required Skills</th>
+                <th>Actions</th>
+            
+                {% for job in jobs %}
+                <tr> 
+                    <td>{{job.title}}</td>
+                    <td>{{job.description}}</td>
+                    <td>{{job.required_skills}}</td>
+
+                    <td><a href="{{url_for('UpdateJob',job_id=job.id)}}" ><button type="submit">Update</button></a>
+
+                   <form action="{{url_for('delete_job',job_id=job.id)}}" method="POST">
+                   <button type="submit" onclick="return confirm('Are you sure ?')">Delete</button>
+                   </form>
+                </tr>
+                {% endfor%}
+                
+                
+            </table>
+    
+        </form>
+        
+    </body>
+</html>

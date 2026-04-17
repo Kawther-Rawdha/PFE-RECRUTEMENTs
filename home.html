@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FindJob | Professional Opportunities</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/home.css') }}">
+</head>
+<body>
+
+<header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+        <nav>
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="conntact.html">Contact</a>
+            <a href="{{url_for('secondpage')}}">Login</a>
+        </nav>
+</header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <div class="hero-text">
+            <h1>
+                Discover Your <span>Professional Future</span>
+            </h1>
+            <p>
+                FindJob connects talent with opportunity.  
+                Join a professional environment designed to help you grow,
+                connect, and succeed in your career.
+            </p>
+
+<a href="{{ url_for('secondpage') }}" class="subscribe-btn"> Subscribe Now</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+                 alt="Professional people working together">
+        </div>
+
+       
+    </section>
+
+</body>
+</html>

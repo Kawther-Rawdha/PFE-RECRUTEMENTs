@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+    <head> <title>Student | CV</title>
+    <meta charset="UTF-8"></head>
+    <body>
+    <header>
+        <nav>
+            <a href="{{url_for('studentdashboard')}}">Dashboard</a>
+            <a href="{{url_for('studentprofile')}}">Update profile</a>
+            <a href="{{url_for('student_cv')}}">Cv</a>
+            <a href="{{url_for('chats',student_id=current_user.id)}}">Messages</a>
+            <a href="{{url_for('logout')}}">Logout</a>
+        </nav>
+    </header>
+        <img src="{{url_for('static',filename='images/'~ student.profile_pic )}}">
+    <h1>Curriculum Vitae</h1>
+<div class="personal-information">
+    <h2>Personal information</h2>
+    <p>Name : {{student.fullname}}</p>
+    <p>Residence : {{student.residence}}</p>
+    <p>Email : {{student.email}}</p>
+    <p>Phone Number : {{student.phone_number}}</p>
+</div>
+
+<div class="academic-information">
+    <h2>Academic information</h2>
+    <p>Degree obtained : {{student.degree_obtained}}</p>
+    <p>Field : {{student.field}}</p>
+    <p>University GPA : {{student.universtity_gpa}}</p>
+</div>
+
+<div class="skills">
+              <h2>Skills</h2>
+          
+            <table border="1">
+            <thead>
+            <tr>
+            <th>Technical </th>
+            <th>Soft</th>
+            <th>Language</th>
+            </tr>
+            </thead>
+            <tbody>
+                 {% for skill in skills %}
+
+                <tr>
+                    <td>
+                    {% if skill.skill_type=="Technical" %}
+                    {{skill.skill_name}}
+                    {% endif %}
+                    </td>
+                    <td>
+                    {% if skill.skill_type=="Soft" %}
+                    {{skill.skill_name}}
+                    {% endif %}
+                    </td>
+                    <td>
+                    {% if skill.skill_type=="Language" %}
+                    {{skill.skill_name}}
+                    {% endif %}
+                    </td>
+                </tr>
+                {% else %}
+                <tr> <td colspan="3">No skill added</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+            </table>
+ <hr>
+ </div>
+        <hr>
+            <h3>Internships</h3>
+           
+            <table border="1">
+            <thead>
+            <tr>
+            <th>Internship</th>
+            <th>Internship Field</th>
+            <th>Internship Duration</th>
+            </tr>
+            </thead>
+            <tbody>
+                 {% for internship in internships %}
+
+                <tr>
+
+                    <td>{{internship.internship}}</td>
+                    <td>{{internship.internship_field}}</td>
+                    <td>{{internship.internship_duration}}</td>
+
+                </tr>
+                {% else %}
+                <tr> <td colspan="3">No internship added</td>
+                    </tr>
+                    {% endfor %}
+
+            </tbody>
+            </table>
+
+ <hr>
+            <h3>Projects</h3>
+            <table border="1">
+            <thead>
+            <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Technologies</th>
+            </tr>
+            </thead>
+            <tbody>
+                 {% for project in projects %}
+
+                <tr>
+
+                    <td>{{project.title}}</td>
+                    <td>{{project.description}}</td>
+                    <td>{{project.technologies}}</td>
+
+                </tr>
+                {% else %}
+                <tr> <td colspan="3">No project added</td>
+                    </tr>
+                    {% endfor %}
+
+            </tbody>
+            </table>
+
+ <a href="{{url_for('download_cv')}}">
+<button type="button">Download CV as PDF</button></a>
+    </body>
+
+</html>

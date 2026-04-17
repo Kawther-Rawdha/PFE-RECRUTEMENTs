@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<head>
+<title>Admin | Add Skill </title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/add_student.css') }}" rel="stylesheet">
+</head>
+<body>
+   <header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+    </header>
+    <form method="POST" action="{{url_for('add_skill',register_number=student.register_number)}}">
+    {{skill_form.hidden_tag()}}
+    <h2>Skills</h2>
+
+    {{skill_form.skill_name.label}}
+    {{skill_form.skill_name(class="input")}}
+
+    {{skill_form.skill_type.label}}
+    {{skill_form.skill_type()}}
+<button type="submit">Add skill</button> 
+<button type="submit">Cancel</button>
+      
+           
+            <hr>
+            <h3>Technical skills</h3>
+
+            {% set technical_skills=skills |selectattr("skill_type","equalto","Technical")|list %}
+            {% if technical_skills %}
+            {% for skill in technical_skills %}
+            <span>{{skill.skill_name }}</span>
+            {% endfor %}
+            {% else %}
+            <p>No technical skills added</p>
+            {% endif %}
+
+
+                <h3>Soft skills</h3>
+         
+          {% set soft_skills=skills |selectattr("skill_type","equalto","Soft")|list %}
+            {% if soft_skills %}
+            {% for skill in soft_skills %}
+            <span>{{skill.skill_name}}</span>
+            {% endfor %}
+            {% else %}
+            <span>No soft skills added</span>
+            {% endif %}
+                <h3>Language skills</h3>
+           {% set language_skills=skills |selectattr("skill_type","equalto","Language")|list %}
+            {% if language_skills %}
+            {% for skill in language_skills %}
+            <span>{{skill.skill_name}}</span>
+            {% endfor %}
+            {% else %}
+            <p>No language skills added</p>
+            {% endif %}
+ </form>
+</body>
+</html>

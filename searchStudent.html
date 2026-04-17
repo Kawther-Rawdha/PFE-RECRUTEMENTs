@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<head>
+<title>Company| Search  Student </title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/searchTalent.css') }}" rel="stylesheet">
+</head>
+<body>
+   <header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+    </header>
+            <h3>Search Talent Students</h3>
+    <form action="{{url_for('SearchStudent')}}"  method="POST"> 
+        <br>
+        <input type="search" placeholder="Search by skill" name="searched"><button>Search</button>
+
+    </form>
+    <table border="1">
+<tr>
+    <th>Fullname</th>
+    <th>Action</th>
+</tr>
+     {% for student in students %}
+<tr>
+     <td>{{student.fullname}}</td>
+     <td><a href="{{url_for('student_cv')}}">Profile</a></td>
+</tr>
+{% endfor %}
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Applicants</title>
+</head>
+<body>
+
+<h1>Manage Applicants</h1>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Name</th>
+        <th>Job</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+
+    {% for a in applicants %}
+    <tr>
+        <td>{{ a.name }}</td>
+        <td>
+            {% for j in jobs %}
+                {% if j.id == a.job_id %}
+                    {{ j.title }}
+                {% endif %}
+            {% endfor %}
+        </td>
+        <td>{{ a.status }}</td>
+        <td>
+            <form action="/update_status/{{ a.id }}" method="POST">
+                <button name="status" value="accepted">Accept</button>
+                <button name="status" value="rejected">Reject</button>
+                <button name="status" value="shortlisted">Shortlist</button>
+            </form>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>

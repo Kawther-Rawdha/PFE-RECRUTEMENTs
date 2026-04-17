@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin | Add Student </title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/addStd.css') }}" rel="stylesheet">
+</head>
+<body>
+   <header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+        <nav>
+<a href="{{url_for('adminprofile')}}">Dashboard</a>
+ <a href="{{url_for('managestudents')}}">Student Management</a>
+ <a href="{{url_for('companylogin')}}">Company Management</a>
+ <a href="{{url_for('logout')}}">Log Out</a>
+        </nav>
+    </header>
+    <form method="POST" action="{{ url_for('add_student' )}}" enctype="multipart/form-data">
+        {{ form.hidden_tag() }}
+
+ <div class="choisi">
+        
+      <section id="about" class="about">
+        <img src="{{url_for('static' ,filename='images/personeanonyme.jpg')}}">
+        <p class="profile-name">New_Student</p>
+        <div class="profile-photo">
+            <label for="photo">Upload photo</label>
+            <input type="file" id="photo" name="photo">
+        </div>
+    </section>
+        <div class="profile-nav">
+        <button type="button" onclick="showSection('personnal_information')">Personnal information</button>
+        <button type="button" onclick="showSection('academic_information')">Academic information</button>
+        </div>
+
+<div id="personnal_information" class="section">
+    <h3>Personal Information</h3>
+
+    {{ form.fullname.label}}
+    {{ form.fullname(placeholder="Full Name") }}
+    {% for error in form.fullname.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+
+    {{form.sexe.label}}
+    {{form.sexe()}}
+    {% for error in form.sexe.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+    
+    {{form.date_of_birth.label}}
+    {{form.date_of_birth(type="date")}}
+    {% for error in form.date_of_birth.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+    
+    {{ form.email.label }}
+    {{ form.email(placeholder="Email@gmail.com") }}
+    {% for error in form.email.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+
+    {{ form.residence.label }}
+    {{ form.residence(placeholder="Residence") }}
+    {% for error in form.residence.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+
+    {{ form.phone_number.label }}
+    {{ form.phone_number(placeholder="Phone Number") }}
+    {% for error in form.phone_number.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+
+</div>
+
+<div id="academic_information" class="section">
+    <h3>Academic Information</h3>
+
+    {{ form.register_number.label }}
+    {{ form.register_number(placeholder="Register number") }}
+    {% for error in form.register_number.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+    
+     {{ form.password.label }}
+    {{ form.password(placeholder="Enter password") }}
+    
+    {{ form.degree_obtained.label }}
+    {{ form.degree_obtained(placeholder="Degree obtained") }}
+    {% for error in form.degree_obtained.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+    
+    {{ form.field.label }}
+    {{ form.field() }}
+    {% for error in form.field.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+   
+    {{ form.year_of_study.label }}
+    {{ form.year_of_study(placeholder="1st year, 2nd year...") }}
+    {% for error in form.year_of_study.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+
+    {{form.university_gpa.label}}
+    {{form.university_gpa()}}
+    {{form.add()}}
+ 
+</div>
+</form>
+
+<script src="{{url_for('static',filename='js/studentprofile.js')}}"></script>
+</body>
+</html>

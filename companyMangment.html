@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FindJob | Company Management</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/companyManagement.css') }}" rel="stylesheet"></head>
+<body>
+<header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+        <nav>
+<a href="{{url_for('adminprofile')}}">Dashboard</a>
+ <a href="{{url_for('managestudents')}}">Student Management</a>
+ <a href="{{url_for('companyMangment')}}">Company Management</a>
+ <a href="{{url_for('logout')}}">Log Out</a>
+        </nav>
+    </header>
+    <div class="top-section">
+    <div class="search-container">
+        <form method="GET" >
+    <input type="text" name="search" placeholder="search by name">
+    <button type="submit">Search</button>
+    </form>
+    </div>
+    
+<div class="main_container">
+<div class="table-container">
+<table border="1">
+<tr>
+    <th>Company name</th>
+    <th>Email</th>
+    <th>adress</th>
+    <th>Action</th>
+    
+</tr>
+     {% for company in company %}
+<tr>
+     <td>{{company.company_name}}</td>
+    
+     <td>  </td>
+    <td> <a href="{{url_for('update_profile',name=company.company_name)}}">profile</a>
+      <form method="POST" action="{{url_for('delete_company',name=company.company_name)}}" style="display: inline;">
+      <button type="submit" onclick="return confirm('Are you sure ?')">   Delete</button>
+            </form>        
+    </td>
+</tr>
+      {% endfor %}
+</table>
+</div>
+</div>
+</body>
+</html>

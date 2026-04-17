@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FindJob | Student Profile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/studentprofile.css') }}" rel="stylesheet">
+</head>
+<body>
+    <header>
+ <a href="{{url_for('home')}}">
+<img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+     <h1>Find<span class="h1a">Job</span></h1>
+  </a>
+</header>
+    <form method="POST" action="{{ url_for('#puis je fire') }}">
+        {{ form.hidden_tag() }}
+
+
+        <div class="choisi">
+            <nav>
+                <a href="{{url_for('logout')}}">Log Out</a>
+            </nav>
+
+    <div class="profile-photo">
+        <img id="profilePreview" src="{{ url_for('static', filename='images/personneanonyme.jpg') }}" alt="{{current_user.fullname if current_user.is_authenticated else'user'}}">
+        <input type="file" id="profileImage" accept="image/*">
+        <label for="profileImage">Upload Photo</label>
+    </div>
+        <div class="profile-nav">
+        <button type="button" onclick="showSection('personnal_information')">Personnal information</button>
+        <button type="button" onclick="showSection('academic_information')">Academic information</button>
+        <button type="button"  onclick="showSection('skills')">Skills</button>
+        <button type="button"  onclick="showSection('proffessionelle_experience')">Proffessionelle experience</button>
+        <button type="button" onclick="showSection('employability_data')">Employability data</button>
+        </div>
+
+<div id="personnal_information" class="section">
+    <h3>Personal Information</h3>
+
+    {{ form.fullname.label}}
+    {{ form.fullname(placeholder="Full Name") }}
+    {% for error in form.fullname.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+
+    {{form.sexe.label}}
+    {{form.sexe()}}
+       
+    
+    {{ form.email.label }}
+    {{ form.email(placeholder="Email@gmail.com") }}
+    {% for error in form.email.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+
+    {{ form.residence.label }}
+    {{ form.residence(placeholder="Residence") }}
+
+    {{ form.phone_number.label }}
+    {{ form.phone_number(placeholder="Phone Number") }}
+    {% for error in form.phone_number.errors %}
+        <span class="error">{{ error }}</span>
+    {% endfor %}
+
+</div>
+
+<div id="academic_information" class="section">
+    <h3>Academic Information</h3>
+
+    {{ form.register_number.label }}
+    {{ form.register_number(placeholder="Register number") }}
+
+    {{form.password.label}}
+    {{form.password(placeholder="enter password")}}
+       
+    
+    {{ form.degree_obtained.label }}
+    {{ form.degree_obtained(placeholder="Degree obtained") }}
+    
+    {{ form.field.label }}
+    {{ form.field(placeholder="Field / Major") }}
+   
+    {{ form.year_of_study.label }}
+    {{ form.year_of_study(placeholder="1st year, 2nd year...") }}
+
+    {{ form.student_id.label }}
+    {{ form.student_id(placeholder="Student ID") }}
+
+    {{ form.group_name.label }}
+    {{ form.group_name(placeholder="Group") }}
+
+    {{ form.overall_gpa.label }}
+    {{ form.overall_gpa(placeholder="Overall gpa") }}
+
+    {{ form.class_rank.label }}
+    {{ form.class_rank(placeholder="Class rank") }}
+
+</div>
+<div id="skills" class="section">
+    <h3>Skills</h3>
+
+    {{ form.technical.label }}
+    {{ form.technical(placeholder="Programming, Web Development...") }}
+
+    {{ form.language.label }}
+    {{ form.language(placeholder="Arabic, French, English...") }}
+
+    {{ form.soft.label }}
+    {{ form.soft(placeholder="Communication, Teamwork...") }}
+
+</div>
+<div id="proffessionelle_experience" class="section">
+    <h3>Professional Experience</h3>
+
+    {{ form.internshipe.label }}
+    {{ form.internshipe(placeholder="Internship Description") }}
+
+    {{ form.internship_Duration.label }}
+    {{ form.internship_Duration(placeholder="Internship Duration") }}
+
+    {{ form.internship_Field.label }}
+    {{ form.internship_Field(placeholder="Internship Field") }}
+
+    {{ form.project_Completed.label }}
+    {{ form.project_Completed(placeholder="Projects Completed") }}
+
+</div>
+<div id="employability_data" class="section">
+    <h3>Employability Data</h3>
+
+    {{ form.post_graduation_employment.label }}
+    {{ form.post_graduation_employment(placeholder="Employment after Graduation") }}
+
+    {{ form.company_name.label }}
+    {{ form.company_name(placeholder="Company Name") }}
+
+     {{form.add(class="btn-custom")}}
+</div>
+        </div>
+</form>
+<script src="{{url_for('static',filename='js/studentprofile.js')}}"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FindJob | Professional Opportunities</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="{{url_for('static',filename='css/sc.css')}}">
+</head>
+<body>
+
+<header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+</header>
+
+<div class="choisi">
+    <div class="welcome-section">
+        <h2>WELCOME BACK!</h2>
+        <h3>Select your role to continue</h3>
+    </div>
+
+    <div class="role-buttons">
+        <a href="{{url_for('adminlogin')}}" class="role-button">
+            <div class="icon-container">
+                <i class="fas fa-user-shield"></i>
+            </div>
+            <div class="role-info">
+                <span class="role-title">Administrator</span>
+                <span class="role-desc">Manage students and view analytics</span>
+            </div>
+            <div class="arrow">→</div>
+        </a>
+
+
+<a href="{{ url_for('studentlogin') }}" class="role-button">           
+     <div class="icon-container">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="role-info">
+                <span class="role-title">Student</span>
+                <span class="role-desc">View profile and company messages</span>
+            </div>
+            <div class="arrow">→</div>
+        </a>
+
+        <a href="{{ url_for('companylogin') }}" class="role-button">
+            <div class="icon-container">
+                <i class="fas fa-building"></i>
+            </div>
+            <div class="role-info">
+                <span class="role-title">Company</span>
+                <span class="role-desc">Find and contact talented students</span>
+            </div>
+            <div class="arrow">→</div>
+        </a>
+    </div>
+    
+    <div class="footer-text">
+        Secure login • Encrypted data • Privacy protected
+    </div>
+</div>
+
+</body>
+</html>

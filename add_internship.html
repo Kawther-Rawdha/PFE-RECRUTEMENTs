@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="UTF-8">
+<head>
+<title>Admin | Add Internship </title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/add_student.css') }}" rel="stylesheet">
+</head>
+<body>
+   <header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+    
+    </header>
+    <form method="POST" action="{{url_for('add_internship',register_number=student.register_number)}}">
+    {{internship_form.hidden_tag()}}
+    <h3>Internship</h3>
+    {{internship_form.internship()}}
+
+    <h3>Internship Field</h3>
+    {{internship_form.internship_field()}}
+
+    <h3>Internship Duration</h3>
+    {{internship_form.internship_duration()}}
+   
+    {{internship_form.submit()}}
+    <a href="{{url_for('studentprofile',register_number=student.register_number)}}">Cancel</a>
+
+ </form>
+</body>
+</html>

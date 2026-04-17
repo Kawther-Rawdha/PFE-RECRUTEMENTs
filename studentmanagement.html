@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FindJob | Student Management</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="{{ url_for('static', filename='css/studentMang.css') }}" rel="stylesheet"></head>
+<body>
+<header>
+    <a href="{{url_for('home')}}">
+    <img src="{{ url_for('static', filename='images/findjob.jpg') }}" alt="Logo Icon">      
+        <h1>Find<span class="h1a">Job</span></h1>
+    </a>
+
+        <nav>
+ <a href="{{url_for('adminprofile')}}">Dashboard</a>
+ <a href="{{url_for('managestudents')}}">Student Management</a>
+ <a href="{{url_for('companylogin')}}">Company Management</a>
+ <a href="{{url_for('logout')}}">Log Out</a>
+        </nav>
+
+</header>
+    <div class="top-section">
+   
+    <div class="search-container">
+    <form method="POST" action="{{url_for('search')}}">
+        {{form.hidden_tag()}}
+        <input type="search" placeholder="Search by register number" name="searched">
+        <button type="submit">Search</button>
+    </form>
+    </div>
+
+    <div class="add-btn-container"><a href="{{url_for('add_student')}}" class="btn">Add Student</a></div>
+    </div>
+<div class="main_container">
+<div class="table-container">
+<table border="1">
+<tr>
+    <th>Fullname</th>
+    <th>Skills</th>
+    <th>Employability score</th>
+    <th>Actions</th>
+</tr>
+     {% for student in students %}
+<tr>
+     <td>{{student.fullname}}</td>
+     <td>
+     {% for skill in student.skills %}
+     {% if skill.skill_name %}
+      {{skill.skill_name}}
+      {% endif %}
+     {% endfor %}
+     </td>
+     <td></td>
+    <td> <a href="{{url_for('update_profile',register_number=student.register_number)}}">profile</a>
+      <form method="POST" action="{{url_for('delete_student',register_number=student.register_number)}}" style="display: inline;">
+      <button type="submit" onclick="return confirm('Are you sure ?')">Delete</button>
+            </form>        
+    </td>
+</tr>
+      {% endfor %}
+</table>
+</div>
+</div>
+</body>
+</html>

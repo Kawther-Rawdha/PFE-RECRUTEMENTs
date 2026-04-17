@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+    <head> <title>Student | Update profile</title></head>
+     <body>
+        <!-- ---------------------- HEADER--------------------------->
+    <header>
+        <nav>
+            <a href="{{url_for('studentdashboard')}}">Dashboard</a>
+            <a href="{{url_for('studentprofile')}}">Update profile</a>
+            <a href="{{url_for('student_cv')}}">Cv</a>
+            <a href="{{url_for('chats',student_id=current_user.id)}}">Messages</a>
+            <a href="{{url_for('logout')}}">Logout</a>
+        </nav>
+    </header>
+
+           <!-- ----------------------STUDENT PROFILE --------------------------->
+
+        <form action="{{url_for('studentprofile')}}" method='POST' enctype="multipart/form-data">
+               {{form.hidden_tag() }}
+
+               {{form.profile_picture.label}}
+               {{form.profile_picture()}}
+               {% if student.profile_pic %}
+              <img src="{{ url_for('static', filename='images/' + student.profile_pic) }}"
+              width="120" height="120">
+               {% else %}
+              <img src="{{ url_for('static', filename='images/default.png') }}"
+              width="120" height="120">
+              {% endif %}
+                <div class="card">
+        
+                   <p>Name:
+                    {{student.fullname}}
+                   </p>
+                    <p>Register Number
+                    {{student.register_number}}
+                </p>
+                   
+                <p>Degree obtained:
+                    {{student.degree_obtained}}</p>
+
+                <p>Field :
+                    {{student.field}}</p>
+
+                <p>University GPA
+                    {{student.university_gpa}}</p>
+
+            <p>Profile Picture :
+                {{student.profile_pic}}
+            </p>
+                    </div>
+                       <div class="section">
+      <button type="button" onclick="showSection('personal')">Personal information</button>
+      <button type="button" onclick="showSection('experience')">Experience</button>   
+    </div>
+            <div id="personal">
+
+                <h3>Personnal information</h3>
+                {{form.email.label}}
+                {{form.email()}}
+                <br>
+                <p> {{form.residence.label}}
+                    {{form.residence()}}
+
+                </p>
+                {{form.phone_number.label}}
+                {{form.phone_number()}}
+        
+            
+
+                <h3>Employement data</h3>
+                 {{form.post_graduation_employment.label}}
+                 {{form.post_graduation_employment()}}
+                <br>
+                  {{form.company_name.label}}
+                  {{form.company_name()}}
+                <br>
+                {{form.update()}}
+                </div>
+    </form>
+            
+                <!-- ---------------------- ADD SKILL-------------------------->
+
+              <div id="experience">
+           <form action="{{url_for('add_skill',register_number=student.register_number)}}" method="post">
+           {{ skill_form.hidden_tag()}}
+            <h3>Skills</h3>
+
+            {{skill_form.skill_name.label}}
+            {{skill_form.skill_name()}}
+            {{skill_form.skill_type.label}}
+            {{skill_form.skill_type()}}
+            <button type="submit">Add </button> 
+            <table border="1">
+            <thead>
+            <tr>
+            <th>Technical </th>
+            <th>Soft</th>
+            <th>Language</th>
+            </tr>
+            </thead>
+            <tbody>
+                 {% for skill in skills %}
+
+                <tr>
+                    <td>
+                    {% if skill.skill_type=="Technical" %}
+                    {{skill.skill_name}}
+                    {% endif %}
+                    </td>
+                    <td>
+                    {% if skill.skill_type=="Soft" %}
+                    {{skill.skill_name}}
+                    {% endif %}
+                    </td>
+                    <td>
+                    {% if skill.skill_type=="Language" %}
+                    {{skill.skill_name}}
+                    {% endif %}
+                    </td>
+                </tr>
+                {% else %}
+                <tr> <td colspan="3">No skill added</td>
+                    </tr>
+                {% endfor %}
+
+            </tbody>
+            </table>
+            </form>
+        <hr>
+                <!-- ---------------------- ADD INTERNSHIP--------------------------->
+
+        <form method="POST" action="{{url_for('add_internship',register_number=student.register_number)}}">
+            {{internship_form.hidden_tag()}}
+            <h3>Internships</h3>
+            {{internship_form.internship.label}}
+            {{internship_form.internship()}}
+            {{internship_form.internship_field.label}}
+            {{internship_form.internship_field()}}
+            {{internship_form.internship_duration.label}}
+            {{internship_form.internship_duration()}}
+            <button type="submit">Add </button> 
+            <table border="1">
+            <thead>
+            <tr>
+            <th>Internship</th>
+            <th>Internship Field</th>
+            <th>Internship Duration</th>
+            </tr>
+            </thead>
+            <tbody>
+                 {% for internship in internships %}
+
+                <tr>
+
+                    <td>{{internship.internship}}</td>
+                    <td>{{internship.internship_field}}</td>
+                    <td>{{internship.internship_duration}}</td>
+
+                </tr>
+                {% else %}
+                <tr> <td colspan="3">No internship added</td>
+                    </tr>
+                    {% endfor %}
+
+            </tbody>
+            </table>
+             </form>
+ <hr>
+         <!-- ----------------------ADD PROJECT--------------------------->
+
+  <form method="POST" action="{{url_for('add_project',register_number=student.register_number)}}">
+            {{project_form.hidden_tag()}}
+            <h3>Projects</h3>
+            {{project_form.title.label}}
+            {{project_form.title()}}
+            {{project_form.description.label}}
+            {{project_form.description()}}
+            {{project_form.technologies.label}}
+            {{project_form.technologies()}}
+            <button type="submit">Add </button> 
+            <table border="1">
+            <thead>
+            <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Technologies</th>
+            </tr>
+            </thead>
+            <tbody>
+                 {% for project in projects %}
+
+                <tr>
+
+                    <td>{{project.title}}</td>
+                    <td>{{project.description}}</td>
+                    <td>{{project.technologies}}</td>
+
+                </tr>
+                {% else %}
+                <tr> <td colspan="3">No project added</td>
+                    </tr>
+                    {% endfor %}
+
+            </tbody>
+            </table>
+         </form>
+
+                 <!-- ---------------------- ADD CERTAFICATION-------------------------->
+
+ <form method="POST" action="{{url_for('add_certafication',register_number=student.register_number)}}">
+            {{certafication_form.hidden_tag()}}
+            <h3>Certafications</h3>
+            {{certafication_form.name.label}}
+            {{certafication_form.name()}}
+            {{certafication_form.organization.label}}
+            {{certafication_form.organization()}}
+            
+            <button type="submit">Add </button> 
+            <table border="1">
+            <thead>
+            <tr>
+            <th>Name</th>
+            <th>Organization</th>
+            </tr>
+            </thead>
+            <tbody>
+                 {% for certafication in certafications %}
+
+                <tr>
+
+                    <td>{{certafication.name}}</td>
+                    <td>{{certafication.organization}}</td>
+
+                </tr>
+                {% else %}
+                <tr> <td colspan="2">No certification added</td>
+                    </tr>
+                    {% endfor %}
+
+            </tbody>
+            </table>
+           </form>
+ </div>
+ <script>
+       function showSection(section){
+
+        document.getElementById("personal").style.display = "none";
+        document.getElementById("experience").style.display = "none";
+        document.getElementById(section).style.display = "block";
+        }
+        window.onload=function(){
+         showSection("personal")
+        };
+ </script>
+ </body>
+ </html>
